@@ -1,0 +1,19 @@
+# Secrets & environment files (NEVER commit)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.streamlit/machine_id*
+
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local SQLite databases & logs
+*.sqlite
+*.sqlite3
+*.db
+logs/
